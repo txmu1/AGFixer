@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛠️ AGFixer
+# 🛠️ AGFixer (Заброшен)
 
 ### Диагностика и ремонт Antigravity без лишней возни
 
